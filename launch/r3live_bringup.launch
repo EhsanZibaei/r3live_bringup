@@ -1,0 +1,14 @@
+<launch>
+  <!-- Include the dewarped camera launch file -->
+  <include file="$(find camera_bringup)/launch/dewarped_cameras.launch" />
+
+  <include file="$(find rslidar_sdk)/launch/start.launch" />
+
+  <include file="$(find inertial_sense_ros)/launch/example_params.launch" />
+
+  <!-- Include the TF launch file -->
+  <include file="$(find camera_bringup)/launch/tf.launch" />
+
+  <include file="$(find r3live)/launch/r3live_imu_camera_lidar.launch" />
+
+</launch>
